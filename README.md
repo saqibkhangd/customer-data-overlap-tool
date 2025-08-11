@@ -3,7 +3,7 @@
 
 **Project Overview**
 
-This Python-based tool identifies **overlapping customer records** between **Shopify** (customer export) and **Dispatch Track** (customer prioritized) datasets.  
+This Python-based tool identifies **overlapping customer records** between two datasets.  
 Overlaps are found based on:
 - 📞 **Phone numbers**  
 - 📧 **Email addresses**  
